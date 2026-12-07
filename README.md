@@ -6,8 +6,33 @@ POSTGRES_URI= \
 JWT_SECRET= \
 NODE_ENV=
 
-## Test PMERN Stack:
+## Test ReactJS:
 
 npm install \
 npm install --prefix views \
 npm run dev:all
+
+## Test ReactNative:
+
+First terminal: \
+\
+npm install \
+cd viewsReactNative \
+npm install \
+npm run android \
+npm start \
+\
+Second terminal: \
+npm run dev:all \
+\
+Third terminal: \
+Do this first if your drive is encrypted: \
+cd viewsReactNative \
+mv node_modules/react-native-screens/android/build /tmp/react-native-screens-build \
+ln -s /tmp/react-native-screens-build node_modules/react-native-screens/android/build \
+If not encrypted then just go straight to build: \
+./gradlew clean \
+./gradlew assembleDebug \
+\
+Open Android Studio at /DataEntryNodeJS/viewsReactNative/android \
+Run emulator
