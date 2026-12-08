@@ -8,7 +8,7 @@ interface HeaderProps {
 }
 
 export default function Header({
-  title = "DataEntryPMERNStack",
+  title = "DataEntryNodeJS",
   showLogout = false,
 }: HeaderProps) {
   const navigate = useNavigate();

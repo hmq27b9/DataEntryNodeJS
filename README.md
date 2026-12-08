@@ -9,7 +9,7 @@ NODE_ENV=
 ## Test ReactJS:
 
 npm install \
-npm install --prefix views \
+npm install --prefix viewsReactJS \
 npm run dev:all
 
 ## Test ReactNative:
@@ -27,12 +27,20 @@ npm run dev:all \
 \
 Third terminal: \
 Do this first if your drive is encrypted: \
+cd viewsReactNative/android \
+./gradlew clean \
 cd viewsReactNative \
 mv node_modules/react-native-screens/android/build /tmp/react-native-screens-build \
 ln -s /tmp/react-native-screens-build node_modules/react-native-screens/android/build \
+cd viewsReactNative \
+rm -rf node_modules/react-native-screens/android/build \
+rm -rf /tmp/rnscreens-build \
+mkdir -p /tmp/rnscreens-build \
+ln -s /tmp/rnscreens-build node_modules/react-native-screens/android/build \
+
 If not encrypted then just go straight to build: \
-./gradlew clean \
+cd viewsReactNative/android \
 ./gradlew assembleDebug \
 \
-Open Android Studio at /DataEntryNodeJS/viewsReactNative/android \
+Open Android Studio at /viewsReactNative/android \
 Run emulator

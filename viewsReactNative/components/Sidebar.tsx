@@ -44,7 +44,7 @@ export default function Sidebar({
 
         <View style={styles.sidebar}>
           <View style={styles.brandSection}>
-            <Text style={styles.brand}>DataEntryPMERNStack</Text>
+            <Text style={styles.brand}>DataEntryNodeJS</Text>
             <Text style={styles.userInfo}>{user?.username}</Text>
           </View>
 

@@ -30,7 +30,7 @@ class SceneDelegate: RCTDefaultReactNativeFactoryDelegate, UIWindowSceneDelegate
     #endif
     
     reactNativeFactory?.startReactNative(
-      withModuleName: "DataEntryPMERNStackMobile",
+      withModuleName: "DataEntryNodeJSMobile",
       in: window,
       connectionOptions: connectionOptions
     )

@@ -44,12 +44,12 @@ app.use("/api/data-entry-mongo", dataEntryMongoRoutes);
 
 // Health check
 app.get("/api", (_req: Request, res: Response) => {
-  res.json({ message: "DataEntryPMERNStack API running" });
+  res.json({ message: "DataEntryNodeJS API running" });
 });
 
-// Production: serve built React app from views/dist
+// Production: serve built React app from viewsReactJS/dist
 if (process.env.NODE_ENV === "production") {
-  const distPath = path.join(__dirname, "..", "views", "dist");
+  const distPath = path.join(__dirname, "..", "viewsReactJS", "dist");
   app.use(express.static(distPath));
 
   // Express 5 wildcard syntax

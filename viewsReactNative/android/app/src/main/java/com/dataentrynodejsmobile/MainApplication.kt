@@ -1,4 +1,4 @@
-package com.dataentrypmernstackmobile
+package com.dataentrynodejsmobile
 
 import android.app.Application
 import com.facebook.react.PackageList

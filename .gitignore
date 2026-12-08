@@ -1,5 +1,5 @@
 node_modules
 dist
-views/node_modules
-views/dist
+viewsReactJS/node_modules
+viewsReactJS/dist
 .env

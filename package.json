@@ -1,13 +1,13 @@
 {
-  "name": "dataentrypmernstack",
+  "name": "dataentrynodejs",
   "version": "1.0.0",
   "main": "dist/app.js",
   "scripts": {
     "dev": "tsx watch app.ts",
     "build": "tsc",
     "start": "node dist/app.js",
-    "client": "npm --prefix views run dev",
-    "client:build": "npm --prefix views run build",
+    "client": "npm --prefix viewsReactJS run dev",
+    "client:build": "npm --prefix viewsReactJS run build",
     "dev:all": "concurrently \"npm run dev\" \"npm run client\""
   },
   "dependencies": {
