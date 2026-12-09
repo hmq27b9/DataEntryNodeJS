@@ -12,7 +12,7 @@ import dataEntryMongoRoutes from "./routes/dataEntryMongoRoutes";
 dotenv.config();
 
 const app = express();
-const PORT = Number(process.env.PORT) || 5000;
+const PORT = Number(process.env.PORT);
 
 // CORS Configuration
 // Allow the web frontend, the Android emulator, and all origins in dev
@@ -47,12 +47,14 @@ app.get("/api", (_req: Request, res: Response) => {
   res.json({ message: "DataEntryNodeJS API running" });
 });
 
-// Production: serve built React app from viewsReactJS/dist
+// Production: serve built app from dist
 if (process.env.NODE_ENV === "production") {
-  const distPath = path.join(__dirname, "..", "viewsReactJS", "dist");
-  app.use(express.static(distPath));
+  const arg = process.argv.find((a) => a.startsWith("--frontend="));
+  const frontend = arg?.split("=")[1] === "vue" ? "viewsVueJS" : "viewsReactJS";
+  const distPath = path.join(__dirname, "..", frontend, "dist");
+  console.log(`🖥️  Serving ${frontend} from ${distPath}`);
 
-  // Express 5 wildcard syntax
+  app.use(express.static(distPath));
   app.get("/*splat", (_req: Request, res: Response) => {
     res.sendFile(path.join(distPath, "index.html"));
   });

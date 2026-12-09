@@ -47,7 +47,7 @@ export default function DashboardView() {
     <>
       <Header showLogout />
       <main style={styles.main}>
-        <p style={styles.kicker}>dashboard</p>
+        <p style={styles.kicker}>dashboard react</p>
         <h1 style={styles.title}>{user.username}</h1>
         <p style={styles.meta}>{user.email}</p>
       </main>

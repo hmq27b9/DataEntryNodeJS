@@ -10,7 +10,13 @@ NODE_ENV=
 
 npm install \
 npm install --prefix viewsReactJS \
-npm run dev:all
+npm run dev:all:react
+
+## Test VueJS:
+
+npm install \
+npm install --prefix viewsVueJS \
+npm run dev:all:vue
 
 ## Test ReactNative:
 

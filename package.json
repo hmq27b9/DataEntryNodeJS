@@ -4,11 +4,15 @@
   "main": "dist/app.js",
   "scripts": {
     "dev": "tsx watch app.ts",
+    "client:react": "npm --prefix viewsReactJS run dev",
+    "client:vue": "npm --prefix viewsVueJS run dev",
+    "dev:all:react": "concurrently \"npm run dev\" \"npm run client:react\"",
+    "dev:all:vue": "concurrently \"npm run dev\" \"npm run client:vue\"",
     "build": "tsc",
-    "start": "node dist/app.js",
-    "client": "npm --prefix viewsReactJS run dev",
-    "client:build": "npm --prefix viewsReactJS run build",
-    "dev:all": "concurrently \"npm run dev\" \"npm run client\""
+    "build:react": "npm --prefix viewsReactJS run build && npm run build",
+    "build:vue": "npm --prefix viewsVueJS run build && npm run build",
+    "start:react": "node dist/app.js --frontend=react",
+    "start:vue": "node dist/app.js --frontend=vue"
   },
   "dependencies": {
     "argon2": "^0.45.1",
