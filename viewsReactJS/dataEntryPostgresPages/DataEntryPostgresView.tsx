@@ -1,4 +1,4 @@
-//views/dataEntryPostgresPages/DataEntryPostgresView.tsx
+//viewsReactJS/dataEntryPostgresPages/DataEntryPostgresView.tsx
 import { useEffect, useRef, useState } from "react";
 import Header from "../components/Header";
 import { useAuth } from "../context/AuthContext";

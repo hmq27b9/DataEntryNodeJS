@@ -1,4 +1,4 @@
-//mobile/context/AuthContext.tsx
+//viewsReactNative/context/AuthContext.tsx
 import React, { createContext, useContext, useEffect, useState } from 'react';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { API_URL } from '../config';

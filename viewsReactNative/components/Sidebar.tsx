@@ -1,4 +1,4 @@
-//mobile/components/Sidebar.tsx
+//viewsReactNative/components/Sidebar.tsx
 import React from 'react';
 import {
   View,

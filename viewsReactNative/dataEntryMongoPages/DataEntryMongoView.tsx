@@ -1,4 +1,4 @@
-//mobile/dataEntryMongoPages/DataEntryMongoView.tsx
+//viewsReactNative/dataEntryMongoPages/DataEntryMongoView.tsx
 import React, { useEffect, useState } from 'react';
 import {
   View,

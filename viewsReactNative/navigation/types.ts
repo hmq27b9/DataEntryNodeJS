@@ -1,4 +1,4 @@
-//mobile/navigation/types.ts
+//viewsReactNative/navigation/types.ts
 export type RootStackParamList = {
   Login: undefined;
   Dashboard: undefined;

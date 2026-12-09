@@ -1,4 +1,4 @@
-//mobile/dataEntryPostgresPages/DataEntryPostgresView.tsx
+//viewsReactNative/dataEntryPostgresPages/DataEntryPostgresView.tsx
 import React, { useEffect, useState } from 'react';
 import {
   View,

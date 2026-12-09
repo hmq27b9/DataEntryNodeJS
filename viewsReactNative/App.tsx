@@ -1,4 +1,4 @@
-//mobile/App.tsx
+//viewsReactNative/App.tsx
 import React, { useState } from 'react';
 import { View, Text, TouchableOpacity, StyleSheet } from 'react-native';
 import { NavigationContainer, useNavigation } from '@react-navigation/native';

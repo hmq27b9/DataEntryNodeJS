@@ -1,4 +1,4 @@
-//views/vite.config.ts
+//viewsReactJS/vite.config.ts
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 

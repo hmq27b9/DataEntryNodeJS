@@ -1,4 +1,4 @@
-//mobile/starterPages/LoginView.tsx
+//viewsReactNative/starterPages/LoginView.tsx
 import React, { useState } from 'react';
 import {
   View,

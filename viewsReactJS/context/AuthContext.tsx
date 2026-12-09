@@ -1,4 +1,4 @@
-//views/context/AuthContext.tsx
+//viewsReactJS/context/AuthContext.tsx
 import {
   createContext,
   useCallback,

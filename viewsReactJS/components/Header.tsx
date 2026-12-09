@@ -1,4 +1,4 @@
-//views/components/Header.tsx
+//viewsReactJS/components/Header.tsx
 import { Link, useNavigate } from "react-router-dom";
 import { useAuth } from "../context/AuthContext";
 

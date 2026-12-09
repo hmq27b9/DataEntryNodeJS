@@ -1,4 +1,4 @@
-//views/dataEntryMongoPages/DataEntryMongoView.tsx
+//viewsReactJS/dataEntryMongoPages/DataEntryMongoView.tsx
 import { useEffect, useRef, useState } from "react";
 import Header from "../components/Header";
 import { useAuth } from "../context/AuthContext";

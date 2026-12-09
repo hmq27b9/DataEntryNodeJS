@@ -1,4 +1,4 @@
-//mobile/starterPages/DashboardView.tsx
+//viewsReactNative/starterPages/DashboardView.tsx
 import React from 'react';
 import { View, Text, StyleSheet } from 'react-native';
 import { useAuth } from '../context/AuthContext';
