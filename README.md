@@ -18,6 +18,12 @@ npm install \
 npm install --prefix viewsVueJS \
 npm run dev:all:vue
 
+## Test Angular:
+
+npm install \
+npm install --prefix viewsAngular \
+npm run dev:all:angular
+
 ## Test ReactNative:
 
 First terminal: \

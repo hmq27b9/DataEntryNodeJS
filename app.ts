@@ -49,8 +49,14 @@ app.get("/api", (_req: Request, res: Response) => {
 
 // Production: serve built app from dist
 if (process.env.NODE_ENV === "production") {
+  const FRONTENDS = {
+    react: "viewsReactJS",
+    vue: "viewsVueJS",
+    angular: "viewsAngular",
+  } as const;
   const arg = process.argv.find((a) => a.startsWith("--frontend="));
-  const frontend = arg?.split("=")[1] === "vue" ? "viewsVueJS" : "viewsReactJS";
+  const key = (arg?.split("=")[1] ?? "react") as keyof typeof FRONTENDS;
+  const frontend = FRONTENDS[key] ?? FRONTENDS.react;
   const distPath = path.join(__dirname, "..", frontend, "dist");
   console.log(`🖥️  Serving ${frontend} from ${distPath}`);
 

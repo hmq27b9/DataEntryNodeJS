@@ -6,13 +6,17 @@
     "dev": "tsx watch app.ts",
     "client:react": "npm --prefix viewsReactJS run dev",
     "client:vue": "npm --prefix viewsVueJS run dev",
+    "client:angular": "npm --prefix viewsAngular run dev",
     "dev:all:react": "concurrently \"npm run dev\" \"npm run client:react\"",
     "dev:all:vue": "concurrently \"npm run dev\" \"npm run client:vue\"",
+    "dev:all:angular": "concurrently \"npm run dev\" \"npm run client:angular\"",
     "build": "tsc",
     "build:react": "npm --prefix viewsReactJS run build && npm run build",
     "build:vue": "npm --prefix viewsVueJS run build && npm run build",
+    "build:angular": "npm --prefix viewsAngular run build && npm run build",
     "start:react": "node dist/app.js --frontend=react",
-    "start:vue": "node dist/app.js --frontend=vue"
+    "start:vue": "node dist/app.js --frontend=vue",
+    "start:angular": "node dist/app.js --frontend=angular"
   },
   "dependencies": {
     "argon2": "^0.45.1",
