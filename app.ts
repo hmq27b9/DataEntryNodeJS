@@ -53,6 +53,7 @@ if (process.env.NODE_ENV === "production") {
     react: "viewsReactJS",
     vue: "viewsVueJS",
     angular: "viewsAngular",
+    svelte: "viewsSvelte",
   } as const;
   const arg = process.argv.find((a) => a.startsWith("--frontend="));
   const key = (arg?.split("=")[1] ?? "react") as keyof typeof FRONTENDS;

@@ -7,16 +7,20 @@
     "client:react": "npm --prefix viewsReactJS run dev",
     "client:vue": "npm --prefix viewsVueJS run dev",
     "client:angular": "npm --prefix viewsAngular run dev",
+    "client:svelte": "npm --prefix viewsSvelte run dev",
     "dev:all:react": "concurrently \"npm run dev\" \"npm run client:react\"",
     "dev:all:vue": "concurrently \"npm run dev\" \"npm run client:vue\"",
     "dev:all:angular": "concurrently \"npm run dev\" \"npm run client:angular\"",
+    "dev:all:svelte": "concurrently \"npm run dev\" \"npm run client:svelte\"",
     "build": "tsc",
     "build:react": "npm --prefix viewsReactJS run build && npm run build",
     "build:vue": "npm --prefix viewsVueJS run build && npm run build",
     "build:angular": "npm --prefix viewsAngular run build && npm run build",
+    "build:svelte": "npm --prefix viewsSvelte run build && npm run build",
     "start:react": "node dist/app.js --frontend=react",
     "start:vue": "node dist/app.js --frontend=vue",
-    "start:angular": "node dist/app.js --frontend=angular"
+    "start:angular": "node dist/app.js --frontend=angular",
+    "start:svelte": "node dist/app.js --frontend=svelte"
   },
   "dependencies": {
     "argon2": "^0.45.1",
