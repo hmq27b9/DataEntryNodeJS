@@ -41,7 +41,7 @@ npm run android \
 npm start \
 \
 Second terminal: \
-npm run dev:all \
+npm run dev \
 \
 Third terminal: \
 Do this first if your drive is encrypted: \
