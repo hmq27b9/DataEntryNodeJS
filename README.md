@@ -24,6 +24,12 @@ npm install \
 npm install --prefix viewsAngular \
 npm run dev:all:angular
 
+## Test Svelte:
+
+npm install \
+npm install --prefix viewsSvelte \
+npm run dev:all:svelte
+
 ## Test ReactNative:
 
 First terminal: \
